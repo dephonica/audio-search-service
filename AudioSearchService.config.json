@@ -1,0 +1,8 @@
+{
+    "trackListFileName": "hashedTracks.list",
+    "maxTracksInResult": 20,
+    "sessionPoolSize": 32,
+    "maxSessionTtlSeconds": 60,
+    "maxSessionInactivitySeconds": 10,
+    "rejectSearchTimePerSecondThresholdMs": 3000
+}

@@ -1,0 +1,13 @@
+Source: audio-search-service
+Section: misc
+Priority: optional
+Maintainer: Max Klimenko <info@dephonica.com>
+Build-Depends: debhelper (>= 9)
+Standards-Version: 3.9.5
+Homepage: https://gitlab.vkpartner.ru/mailru-voice/audio-search-service
+
+Package: audio-search-service
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends},  libfftw3-3
+Description: C++/Qt5 implementation of audio search service with robust 
+ fingerprinting algorithm and CRUD-based API.
